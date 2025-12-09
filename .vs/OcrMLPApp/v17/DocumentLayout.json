@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Dilara\\Desktop\\OcrMLPApp\\",
+  "WorkspaceRootPath": "C:\\Users\\Dilara\\Documents\\OcrMLPApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|C:\\Users\\Dilara\\Desktop\\OcrMLPApp\\neuralnetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|c:\\users\\dilara\\documents\\ocrmlpapp\\neuralnetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|solutionrelative:neuralnetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|c:\\users\\dilara\\desktop\\ocrmlpapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|C:\\Users\\Dilara\\Documents\\OcrMLPApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|C:\\Users\\Dilara\\Desktop\\OcrMLPApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|C:\\Users\\Dilara\\Documents\\OcrMLPApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{25137D65-D267-4695-9855-99F6F2654309}|OcrMLPApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -36,22 +36,21 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\Dilara\\Desktop\\OcrMLPApp\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Dilara\\Documents\\OcrMLPApp\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\Dilara\\Desktop\\OcrMLPApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\Dilara\\Documents\\OcrMLPApp\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
               "ViewState": "AQIAAPgAAAAAAAAAAAAYwAoBAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-05T17:45:01.014Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-05-05T17:45:01.014Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "NeuralNetwork.cs",
-              "DocumentMoniker": "C:\\Users\\Dilara\\Desktop\\OcrMLPApp\\NeuralNetwork.cs",
+              "DocumentMoniker": "C:\\Users\\Dilara\\Documents\\OcrMLPApp\\NeuralNetwork.cs",
               "RelativeDocumentMoniker": "NeuralNetwork.cs",
-              "ToolTip": "C:\\Users\\Dilara\\Desktop\\OcrMLPApp\\NeuralNetwork.cs",
+              "ToolTip": "C:\\Users\\Dilara\\Documents\\OcrMLPApp\\NeuralNetwork.cs",
               "RelativeToolTip": "NeuralNetwork.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -62,7 +61,7 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Form1.cs [Tasar\u0131m]",
-              "DocumentMoniker": "C:\\Users\\Dilara\\Desktop\\OcrMLPApp\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Dilara\\Documents\\OcrMLPApp\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "C:\\Users\\Dilara\\source\\repos\\OcrMLPApp\\Form1.cs [Tasar\u0131m]",
               "RelativeToolTip": "..\\..\\source\\repos\\OcrMLPApp\\Form1.cs [Tasar\u0131m]",
