@@ -1,0 +1,10 @@
+C:\Users\Dilara\source\repos\OcrMLPApp\bin\Debug\OcrMLPApp.exe.config
+C:\Users\Dilara\source\repos\OcrMLPApp\bin\Debug\OcrMLPApp.exe
+C:\Users\Dilara\source\repos\OcrMLPApp\bin\Debug\OcrMLPApp.pdb
+C:\Users\Dilara\source\repos\OcrMLPApp\obj\Debug\OcrMLPApp.csproj.AssemblyReference.cache
+C:\Users\Dilara\source\repos\OcrMLPApp\obj\Debug\OcrMLPApp.Properties.Resources.resources
+C:\Users\Dilara\source\repos\OcrMLPApp\obj\Debug\OcrMLPApp.csproj.GenerateResource.cache
+C:\Users\Dilara\source\repos\OcrMLPApp\obj\Debug\OcrMLPApp.csproj.CoreCompileInputs.cache
+C:\Users\Dilara\source\repos\OcrMLPApp\obj\Debug\OcrMLPApp.exe
+C:\Users\Dilara\source\repos\OcrMLPApp\obj\Debug\OcrMLPApp.pdb
+C:\Users\Dilara\source\repos\OcrMLPApp\obj\Debug\OcrMLPApp.Form1.resources
